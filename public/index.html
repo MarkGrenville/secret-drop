@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Secret drop</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="page.css" />
+  </head>
+  <body>
+    <header class="top">
+      <img class="logo" src="icon.svg" alt="" />
+      <div class="grow">
+        <h1>Secret drop</h1>
+        <p class="muted">Paste it here. It goes straight to where the agent asked, on this computer. The chat never sees it.</p>
+      </div>
+      <span id="count" class="pill"></span>
+    </header>
+    <p id="gone" class="banner" hidden>This agent session has ended, so anything still here can't be delivered. Ask the agent again.</p>
+    <main id="list" class="list"></main>
+    <footer class="muted tiny">Served by the <b>secret-drop</b> MCP on this computer only (127.0.0.1). Nothing you paste leaves it.</footer>
+    <script src="page.js"></script>
+  </body>
+</html>

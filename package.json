@@ -1,0 +1,25 @@
+{
+  "name": "secret-drop-mcp",
+  "version": "1.0.0",
+  "description": "Let AI coding agents ask you for API keys, passwords and one-time PINs without them going through the chat. A local MCP server with a paste page.",
+  "license": "MIT",
+  "author": "Mark Grenville",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MarkGrenville/secret-drop.git"
+  },
+  "homepage": "https://github.com/MarkGrenville/secret-drop#readme",
+  "keywords": ["mcp", "model-context-protocol", "claude-code", "codex", "secrets", "dotenv", "api-keys"],
+  "bin": {
+    "secret-drop-mcp": "bin/secret-drop.js"
+  },
+  "main": "src/core.js",
+  "files": ["bin", "src", "public", "skill", "README.md", "PROMPT.md", "LICENSE"],
+  "scripts": {
+    "start": "node bin/secret-drop.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
